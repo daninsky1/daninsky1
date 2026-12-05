@@ -15,3 +15,9 @@ I build projects in C and C++ to explore how software interacts with hardware, f
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/daniel-silva-santos-800a19163/) · [Email](mailto:daninsky12@gmail.com)
+
+## Away from work
+
+I like free and open-source software because I can study it, change it, and run it on my own terms. At home, I tinker with self-hosted services, local storage, and network automation. I run AI models locally and like seeing how much useful work I can get out of older hardware without wasting power.
+
+I care about keeping old software and games usable and keeping digital collections accessible. I also enjoy retro gaming.
