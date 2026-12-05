@@ -1,27 +1,17 @@
 # Daniel Silva dos Santos
 
-I'm a fullstack web developer from Brazil with a strong interest in performant, maintainable code and system design.
-In my spare time, I explore low-level programming with C/C++ and graphics development.
+I'm a software developer from Brazil with over four years of experience building enterprise applications. I started as an intern and moved into a developer role working on ERP applications with Java, Spring, Vue.js, and SQL.
 
-One of my first meaningful programs was a web scraper for Duolingo, written in Python. That project sparked my curiosity and eventually led me to study **Programming Principles and Practice Using C++**, which in turn inspired me to pursue a Bachelor's degree in Computer Science.
+My work included designing REST and SOAP integrations, tuning Hibernate queries, and modernizing Java code that reads and writes legacy COBOL records. I also built shared Vue components and led hands-on Linux training for interns.
 
-My passion for computing started early, driven by the rich and immersive worlds of PlayStation 2 games like Black (2006) and God of War II.
+## Systems, graphics, and emulation
 
-I'm currently finishing my Bachelor's degree in Computer Science (expected 2025). Professionally, I work mainly with Java and JavaScript, while continuing to build personal projects in C/C++. I also have a bit of experience with Lua.
+I build projects in C and C++ to explore how software interacts with hardware, from CPU instruction decoding to USB device protocols. PlayStation 2 games sparked my curiosity about how graphics and game systems work.
 
-## Interests
-- Software architecture.
-- Graphics programmings.  
-- Low-level systems with C/C++.
+- [TempDisp](https://github.com/daninsky1/tempdisp) · A Linux userspace driver in C++20 that reads CPU temperatures through hwmon and sends them to a USB cooler display over a serial connection.
+- [ARM7TDMI emulator](https://github.com/daninsky1/arm_emulator) · A C++ prototype that decodes and executes a subset of ARMv4T instructions and loads ELF32 segments for assembly experiments.
+- [InkBreaker GUI](https://github.com/daninsky1/inkbreaker-gui) · An experimental C++ GUI framework with SDL3, constraint-based layout, and a drawing interface that separates widgets from the Blend2D renderer.
 
 ## Contact
-- Email: daninsky12@gmail.com  
-- LinkedIn: [https://www.linkedin.com/in/daniel-silva-santos-800a19163/](https://www.linkedin.com/in/daniel-silva-santos-800a19163/)  
 
-## Tech Stack
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/-Spring-6DB33F?style=flat&logo=spring&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+[LinkedIn](https://www.linkedin.com/in/daniel-silva-santos-800a19163/) · [Email](mailto:daninsky12@gmail.com)
